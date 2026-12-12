@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">Ren Stanforth</title>
+  <desc id="d">WordPress engineer, backend and DevOps, from Cebu, Philippines. Currently building 30 apps in 30 days.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f4ee"/>
+      <stop offset="1" stop-color="#e7f6ef"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.5" r="0.45">
+      <stop offset="0" stop-color="#10b981" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="rgba(4,120,87,.10)"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="320" rx="28"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .steam { animation: steam 2.6s ease-in-out infinite; }
+    .steam:nth-child(2) { animation-delay: .35s; }
+    .steam:nth-child(3) { animation-delay: .7s; }
+    @keyframes steam { 0%,100% { opacity: .25; transform: translateY(0); } 50% { opacity: 1; transform: translateY(-6px); } }
+    .line { opacity: 0; animation: rotate 12s infinite; animation-delay: -.6s; }
+    .line:nth-of-type(2) { animation-delay: 3.4s; }
+    .line:nth-of-type(3) { animation-delay: 7.4s; }
+    @keyframes rotate { 0% { opacity: 0; transform: translateY(8px); } 4%,30% { opacity: 1; transform: translateY(0); } 34%,100% { opacity: 0; transform: translateY(-8px); } }
+    .caret { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .steam, .caret { animation: none; }
+      .line { animation: none; opacity: 0; }
+      .line:first-of-type { opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#dots)"/>
+    <rect width="1200" height="320" fill="url(#glow)"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="319" rx="28" fill="none" stroke="#e3ddd1"/>
+
+  <!-- <R> mark -->
+  <g transform="translate(72 52)">
+    <rect width="76" height="76" rx="20" fill="#047857"/>
+    <text x="38" y="50" text-anchor="middle" class="mono" font-size="30" font-weight="800" fill="#ffffff">&lt;R&gt;</text>
+  </g>
+
+  <text x="72" y="190" class="sans" font-size="64" font-weight="800" letter-spacing="-1.5" fill="#1c1917">Ren Stanforth</text>
+  <text x="74" y="228" class="sans" font-size="22" font-weight="600" fill="#57534e">WordPress engineer · Backend &amp; DevOps · Cebu, Philippines</text>
+
+  <!-- rotating tagline -->
+  <g class="mono" font-size="19" font-weight="600" fill="#047857">
+    <text x="74" y="272" class="line">&gt; building 30 apps in 30 days<tspan class="caret">_</tspan></text>
+    <text x="74" y="272" class="line">&gt; themes, plugins &amp; deploy pipelines<tspan class="caret">_</tspan></text>
+    <text x="74" y="272" class="line">&gt; powered by coffee<tspan class="caret">_</tspan></text>
+  </g>
+
+  <!-- coffee cup -->
+  <g transform="translate(905 52) scale(2.35)">
+    <g fill="none" stroke="#a8a29e" stroke-width="4" stroke-linecap="round">
+      <path class="steam" d="M36 28c-4-5 4-8 0-14"/>
+      <path class="steam" d="M48 26c-4-5 4-8 0-14"/>
+      <path class="steam" d="M60 28c-4-5 4-8 0-14"/>
+    </g>
+    <ellipse cx="46" cy="80" rx="34" ry="6" fill="#e2dbcd"/>
+    <path d="M72 44h4a10 10 0 0 1 0 20h-5" fill="none" stroke="#ffffff" stroke-width="6"/>
+    <path d="M18 38h56v12c0 16-12 28-28 28S18 66 18 50z" fill="#ffffff"/>
+    <ellipse cx="46" cy="38" rx="28" ry="6" fill="#4a2c1d"/>
+  </g>
+</svg>
