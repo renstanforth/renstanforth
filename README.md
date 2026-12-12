@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Ren Stanforth: WordPress engineer, backend and DevOps, from Cebu, Philippines. Building 30 apps in 30 days." src="assets/banner-light.svg" width="100%">
+  <img alt="Ren Stanforth: software engineer and WordPress expert, backend and DevOps, from Cebu, Philippines. Building 30 apps in 30 days." src="assets/banner-light.svg" width="100%">
 </picture>
 
 <p align="center">
@@ -14,7 +14,7 @@
 
 ## <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="28"/> Hey there, I'm Ren!
 
-I'm a WordPress engineer from Cebu, Philippines <img src="https://cdn-icons-png.flaticon.com/512/203/203027.png" width="16"/>, and WordPress deputy manager at **createIT**, a software company based in Poland. I build themes and plugins, and I like the parts around them just as much: backend, servers, Docker and deploy pipelines.
+I'm a software engineer and WordPress expert from Cebu, Philippines <img src="https://cdn-icons-png.flaticon.com/512/203/203027.png" width="16"/>, and WordPress deputy manager at **createIT**, a software company based in Poland. I build themes and plugins, and I like the parts around them just as much: backend, servers, Docker and deploy pipelines.
 
 - 🧑‍💻 Leading WordPress work and mentoring the team at createIT
 - 🛠️ Themes, plugins, REST APIs, performance and security

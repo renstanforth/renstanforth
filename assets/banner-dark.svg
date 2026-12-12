@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
   <title id="t">Ren Stanforth</title>
-  <desc id="d">WordPress engineer, backend and DevOps, from Cebu, Philippines. Currently building 30 apps in 30 days.</desc>
+  <desc id="d">Software engineer and WordPress expert, backend and DevOps, from Cebu, Philippines. Currently building 30 apps in 30 days.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#07271c"/>
@@ -49,7 +49,7 @@
   </g>
 
   <text x="72" y="190" class="sans" font-size="64" font-weight="800" letter-spacing="-1.5" fill="#f2f5f3">Ren Stanforth</text>
-  <text x="74" y="228" class="sans" font-size="22" font-weight="600" fill="#a7c4b5">WordPress engineer · Backend &amp; DevOps · Cebu, Philippines</text>
+  <text x="74" y="228" class="sans" font-size="22" font-weight="600" fill="#a7c4b5">Software Engineer · WordPress Expert · Backend &amp; DevOps · Cebu, PH</text>
 
   <!-- rotating tagline -->
   <g class="mono" font-size="19" font-weight="600" fill="#34d399">
