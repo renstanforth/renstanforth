@@ -42,8 +42,8 @@
   </g>
   <rect x=".5" y=".5" width="1199" height="319" rx="28" fill="none" stroke="#e3ddd1"/>
 
-  <!-- Logo mark from renstanforth.com, as vector shapes (GitHub blocks images inside SVGs) -->
-  <g transform="translate(72 48)">
+  <!-- Logo mark from renstanforth.com, inline with the name, as vector shapes (GitHub blocks images inside SVGs) -->
+  <g transform="translate(72 91) scale(0.85)">
     <rect y="3" width="80" height="80" rx="20" fill="rgba(4,120,87,.15)"/>
     <rect width="80" height="80" rx="20" fill="#ffffff"/>
     <svg x="8" y="23.8" width="64" height="32.4" viewBox="0 0 540 273">
@@ -57,14 +57,14 @@
     </svg>
   </g>
 
-  <text x="72" y="190" class="sans" font-size="64" font-weight="800" letter-spacing="-1.5" fill="#1c1917">Ren Stanforth</text>
-  <text x="74" y="228" class="sans" font-size="22" font-weight="600" fill="#57534e">Software Engineer · WordPress Expert · Backend &amp; DevOps · Cebu, PH</text>
+  <text x="160" y="150" class="sans" font-size="64" font-weight="800" letter-spacing="-1.5" fill="#1c1917">Ren Stanforth</text>
+  <text x="74" y="200" class="sans" font-size="22" font-weight="600" fill="#57534e">Software Engineer · WordPress Expert · Backend &amp; DevOps · Cebu, PH</text>
 
   <!-- rotating tagline -->
   <g class="mono" font-size="19" font-weight="600" fill="#047857">
-    <text x="74" y="272" class="line">&gt; building 30 apps in 30 days<tspan class="caret">_</tspan></text>
-    <text x="74" y="272" class="line">&gt; themes, plugins &amp; deploy pipelines<tspan class="caret">_</tspan></text>
-    <text x="74" y="272" class="line">&gt; powered by coffee &amp; powerlifting<tspan class="caret">_</tspan></text>
+    <text x="74" y="244" class="line">&gt; building 30 apps in 30 days<tspan class="caret">_</tspan></text>
+    <text x="74" y="244" class="line">&gt; themes, plugins &amp; deploy pipelines<tspan class="caret">_</tspan></text>
+    <text x="74" y="244" class="line">&gt; powered by coffee &amp; powerlifting<tspan class="caret">_</tspan></text>
   </g>
 
   <!-- coffee cup -->
