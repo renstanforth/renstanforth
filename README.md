@@ -36,6 +36,7 @@ Since December 1, 2026, I ship one small app a day, drawn at random from a deck 
 | 01 | **[App Challenge Randomizer](https://renstanforth.com/30-apps-30-days/)**: shuffles the deck in WP Admin, creates each day's repo and powers the showcase | WordPress plugin · PHP · GitHub API |
 | 02 | **[Quote of the Day](https://renstanforth.com/)**: the green bubble on my site, with one-click sharing | WordPress plugin · PHP · Popover API |
 | 03 | **[Did I Drink Coffee Today?](https://coffee.renstanforth.com/)**: one tap to log a cup, push reminders, passkey sign-in | Cloudflare Workers · D1 · PWA · Web Push |
+| 04 | **[Up for Sale](https://sale.renstanforth.com/)**: my things for sale with live statuses, reserve requests and countdowns | SvelteKit · Cloudflare Workers · D1 · Workers KV |
 
 <p align="center">
   <sub>Live from Day 3:</sub><br>
