@@ -70,7 +70,7 @@ Since December 1, 2026, I ship one small app a day, drawn at random from a deck 
 ## 🛠️ Things I build with
 
 <p align="center">
-  <img alt="WordPress, PHP, JavaScript, TypeScript, Laravel, React, Vue, Node.js, Tailwind CSS, Sass" src="https://skillicons.dev/icons?i=wordpress,php,js,ts,laravel,react,vue,nodejs,tailwind,sass&perline=10">
+  <img alt="WordPress, PHP, JavaScript, TypeScript, Laravel, React, Vue, Svelte, Node.js, Tailwind CSS, Sass" src="https://skillicons.dev/icons?i=wordpress,php,js,ts,laravel,react,vue,svelte,nodejs,tailwind,sass&perline=11">
   <br><br>
   <img alt="Docker, Nginx, Linux, MySQL, PostgreSQL, GitHub Actions, Cloudflare, AWS, Firebase" src="https://skillicons.dev/icons?i=docker,nginx,linux,mysql,postgres,githubactions,cloudflare,aws,firebase&perline=9">
 </p>
