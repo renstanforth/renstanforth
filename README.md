@@ -38,6 +38,7 @@ Since December 1, 2026, I ship one small app a day, drawn at random from a deck 
 | 03 | **[Did I Drink Coffee Today?](https://coffee.renstanforth.com/)**: one tap to log a cup, push reminders, passkey sign-in | Cloudflare Workers · D1 · PWA · Web Push |
 | 04 | **[Up for Sale](https://sale.renstanforth.com/)**: my things for sale with live statuses, reserve requests and countdowns | SvelteKit · Cloudflare Workers · D1 · Workers KV |
 | 05 | **[Cebu Beatboxers](https://cebubeatboxers.renstanforth.com/)**: collectible cards for my city's beatbox scene, with verified titles, crews and events | SvelteKit · Cloudflare Workers · D1 · Passkeys · Google sign-in |
+| 06 | **[Beatbox Tournament](https://cebubeatboxers.renstanforth.com/battles)**: brackets, phone scoring for judges and live results for our battles, with titles landing on the winners' cards | SvelteKit · Cloudflare Workers · D1 · Durable Objects · WebSockets |
 
 <p align="center">
   <sub>Live from Day 3:</sub><br>
